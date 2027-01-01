@@ -14,4 +14,4 @@ You can also open `popup.html` directly in a browser to inspect the design. No b
 
 ## Working extension
 
-For actual audio extraction, [install Audio Extractor from the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk).
+For actual audio extraction, [install Audio Extractor from the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mp4-to-m4a-converter&utm_content=text).
