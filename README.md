@@ -2,9 +2,9 @@
 
 Save the audio from an MP4 video as M4A with Audio Extractor for Chrome. Choose a local video, select M4A, adjust the bitrate, and download a stereo AAC audio file. This workflow is useful for keeping a listening copy of a saved presentation, lesson, or interview.
 
-Download: https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github
+Download: [https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mp4-to-m4a-converter&utm_content=text)
 
-[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)
+[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mp4-to-m4a-converter&utm_content=text)
 
 ## A listening copy from your MP4
 
@@ -43,4 +43,4 @@ Use one local video at a time. The entire MP4 must be within **128 MiB**, and th
 
 An MP4 extension alone does not describe its internal audio codec. The soundtrack needs to be readable by the included engine. The preview and extraction use different decoding paths, so a preview warning can coexist with a usable extraction. For a recording with several language tracks, check which track the video marks as default before choosing this workflow.
 
-**[Open Audio Extractor in the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)**
+**[Open Audio Extractor in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mp4-to-m4a-converter&utm_content=text)**
